@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Exec=xdg-open http://localhost:3000
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=Open Notebook UI
+Comment=Tự động mở giao diện Open Notebook khi đăng nhập
